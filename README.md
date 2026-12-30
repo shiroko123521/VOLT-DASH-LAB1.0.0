@@ -4,11 +4,13 @@
 
 VOLT DASH LAB 是一个不出现在赛道上的“工程工作台”：在浏览器里离线搭建赛车仪表盘，用 640 个原生组件、31 套背景和 22 套模板自由排版，再导出原生像素 PNG，或把成品一键上传到本机 SimHub 的 WebPageItem。
 
-> **下载：** [VOLT DASH LAB1.0.0.zip](https://github.com/shiroko123521/VOLT-DASH-LAB1.0.0/releases/download/v1.0.0/VOLT%20DASH%20LAB1.0.0.zip) · [Release 页面](https://github.com/shiroko123521/VOLT-DASH-LAB1.0.0/releases/tag/v1.0.0)
+> **下载：** [VOLT DASH LAB1.0.0.zip](https://github.com/shiroko123521/VOLT-DASH-LAB1.0.0/releases/download/v1.0.0/VOLT.DASH.LAB1.0.0.zip) · [Release 页面](https://github.com/shiroko123521/VOLT-DASH-LAB1.0.0/releases/tag/v1.0.0)
 >
 > 压缩包大小 **210,256,674 字节（约 200.5 MB）**。
 >
 > SHA-256：`48B7C400C0706DC926A2A042D2FAFCCBC4267D3F04A6E191254149CC1B90E499`
+>
+> 文件名为 `VOLT DASH LAB1.0.0.zip`。GitHub Release 附件显示名与本地、夸克网盘中的名称一致；GitHub 的下载 URL 会把空格转换为点号，下载内容与哈希不变。
 
 ## 非盈利与素材权利声明
 
